@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GSAP Master Laboratory | Advanced Animation Experiments</title>
+    <meta name="description" content="Modern web animasyon tekniklerini test etmek ve öğrenmek için tasarlanmış kapsamlı GSAP Laboratuvarı.">
+    
+    <!-- Google Fonts: Outfit & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@300;400;600;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="new_styles.css">
+    <link rel="stylesheet" href="editor/editor.css">
+</head>
+<body>
+
+    <!-- Smooth Scroll Container (Lenis) -->
+    <div id="smooth-wrapper">
+        <div id="smooth-content">
+            
+            <!-- 1. Hero Section -->
+            <section class="section hero" id="hero">
+                <div class="container">
+                    <h1 class="hero-title">GSAP Master <span class="accent">Lab</span></h1>
+                    <p class="hero-subtitle">İleri seviye scroll animasyonları ve etkileşimli deneyimler.</p>
+                </div>
+                <div class="scroll-indicator">Aşağı Kaydır</div>
+            </section>
+
+            <!-- 2. Horizontal Journey -->
+            <section class="section horizontal" id="horizontal-section">
+                <div class="horizontal-container">
+                    <div class="horizontal-track">
+                        <div class="horizontal-item">
+                            <div class="card-content">
+                                <h2>01. Yatay Yolculuk</h2>
+                                <p>Pürüzsüz yatay kaydırma deneyimi.</p>
+                            </div>
+                        </div>
+                        <div class="horizontal-item">
+                            <div class="card-content">
+                                <h2>Kaydırmaya Devam Et</h2>
+                                <p>Scroll dikey kalsa da hareket yataydır.</p>
+                            </div>
+                        </div>
+                        <div class="horizontal-item">
+                            <div class="card-content">
+                                <h2>Son Durak</h2>
+                                <p>Yatay bölümün sonu.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. Skew Cards Section -->
+            <section class="section skew-section" id="skew">
+                <div class="container">
+                    <h2 class="section-title">02. Skew Effect</h2>
+                    <div class="skew-grid">
+                        <div class="skew-card">Hıza Duyarlı</div>
+                        <div class="skew-card">Eğilme</div>
+                        <div class="skew-card">Efekti</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 4. Parallax Layers Section -->
+            <section class="section parallax-section" id="parallax">
+                <div class="parallax-container">
+                    <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2072&auto=format&fit=crop" alt="Space" class="parallax-layer layer-bg">
+                    <div class="parallax-layer layer-text">
+                        <h2>03. PARALLAX</h2>
+                        <p>Derinlik Algısı</p>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=2070&auto=format&fit=crop" alt="Tech" class="parallax-layer layer-front">
+                </div>
+            </section>
+
+            <!-- 5. Z-Axis Journey -->
+            <section class="section z-axis" id="z-axis">
+                <div class="z-container">
+                    <div class="z-item zoom-element">
+                        <h2 class="zoom-text">04. DERİNLİĞE YOLCULUK</h2>
+                        <div class="zoom-image-container">
+                            <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?q=80&w=2111&auto=format&fit=crop" alt="Nebula" class="zoom-img">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 6. Stacking Layers -->
+            <section class="section stacking" id="stacking">
+                <div class="stack-card card-a">
+                    <h2>05. Katmanlı Geçişler</h2>
+                    <p>Apple tarzı üst üste binen kartlar.</p>
+                </div>
+                <div class="stack-card card-b">
+                    <h2>06. Dinamik Yapı</h2>
+                    <p>Her katman yeni bir hikaye anlatır.</p>
+                </div>
+                <div class="stack-card card-c">
+                    <h2>07. Pürüzsüz Akış</h2>
+                    <p>Modern web'in zirvesi.</p>
+                </div>
+            </section>
+
+            <!-- 7. Typography Focus -->
+            <section class="section typography" id="typo">
+                <div class="typo-track typo-left">
+                    <span>08. CREATIVITY • INNOVATION • DESIGN • TECHNOLOGY • FUTURE •</span>
+                </div>
+                <div class="typo-track typo-right">
+                    <span>• BEYOND LIMITS • GSAP • SCROLL TRIGGER • LENIS • ART •</span>
+                </div>
+            </section>
+
+            <!-- 8. Clip-Path Reveal -->
+            <section class="section reveal" id="reveal">
+                <div class="reveal-mask"></div>
+                <div class="reveal-content">
+                    <h2>09. Clip-Path Reveal</h2>
+                    <p>Görselin maske içinden büyüme efekti.</p>
+                </div>
+            </section>
+
+            <!-- 9. Infinite Loop (Marquee) -->
+            <section class="section marquee" id="marquee">
+                <div class="marquee-track">
+                    <div class="marquee-content">
+                        10. LABORATORY • EXPERIMENT • ANIMATION • CREATIVITY • FUTURE • GSAP • SCROLL TRIGGER • LENIS • 
+                        10. LABORATORY • EXPERIMENT • ANIMATION • CREATIVITY • FUTURE • GSAP • SCROLL TRIGGER • LENIS • 
+                    </div>
+                </div>
+            </section>
+
+            <!-- 10. Text Stagger -->
+            <section class="section stagger" id="stagger">
+                <div class="container">
+                    <h2 class="stagger-text">11. GELECEĞİ TASARLA</h2>
+                </div>
+            </section>
+
+            <!-- 11. Footer / SVG Path Drawing -->
+            <footer class="section footer" id="footer">
+                <div class="footer-content">
+                    <svg class="drawing-svg" viewBox="0 0 500 100">
+                        <path id="signature-path" d="M10,50 Q50,10 90,50 T170,50 T250,50 T330,50 T410,50 T490,50" fill="transparent" stroke="white" stroke-width="2"/>
+                    </svg>
+                    <p>© 2026 GSAP Master Laboratory. All rights reserved.</p>
+                </div>
+            </footer>
+
+        </div>
+    </div>
+
+    <!-- Live Editor UI -->
+    <div id="editor-panel" class="editor-collapsed">
+        <button id="editor-toggle">⚙️</button>
+        <div class="editor-content">
+            <div class="editor-tabs">
+                <button class="tab-btn active" data-tab="scroll">Scroll</button>
+                <button class="tab-btn" data-tab="zoom-skew">Zoom/Skew</button>
+                <button class="tab-btn" data-tab="stack-typo">Stack/Typo</button>
+                <button class="tab-btn" data-tab="advanced">Advanced</button>
+                <button class="tab-btn" data-tab="colors">Colors</button>
+                <button class="tab-btn" data-tab="guide">Guide</button>
+            </div>
+            <div class="tab-panels">
+                <!-- ... existing panels ... -->
+                <div class="panel active" id="tab-scroll">
+                    <label>Scroll Smoothness (Lerp) <input type="range" id="lerp" min="0.01" max="0.3" step="0.01" value="0.1"></label>
+                    <label>Horizontal Card Width <input type="range" id="card-width" min="50" max="150" value="100"></label>
+                </div>
+                
+                <div class="panel" id="tab-zoom-skew">
+                    <label>Skew Intensity <input type="range" id="skew-intensity" min="0" max="40" value="10"></label>
+                    <label>Z-Axis Zoom Scale <input type="range" id="zoom-scale" min="5" max="50" value="20"></label>
+                    <label>Parallax Strength <input type="range" id="parallax-strength" min="0" max="300" value="100"></label>
+                </div>
+
+                <div class="panel" id="tab-stack-typo">
+                    <label>Stack Card Gap <input type="range" id="stack-gap" min="100" max="600" value="400"></label>
+                    <label>Typo Scroll Speed <input type="range" id="typo-speed" min="10" max="100" value="20"></label>
+                </div>
+
+                <div class="panel" id="tab-advanced">
+                    <label>Reveal Mask Size <input type="range" id="reveal-size" min="50" max="250" value="150"></label>
+                    <label>Text Stagger Delay <input type="range" id="stagger-delay" min="0.01" max="0.2" step="0.01" value="0.05"></label>
+                    <label>Marquee Speed (s) <input type="range" id="marquee-speed" min="5" max="60" value="20"></label>
+                </div>
+
+                <div class="panel" id="tab-colors">
+                    <label>Hero BG <input type="color" id="color-hero" value="#0a0a0a"></label>
+                    <label>Horizontal BG <input type="color" id="color-horizontal" value="#000000"></label>
+                    <label>Z-Axis BG <input type="color" id="color-zaxis" value="#050505"></label>
+                    <label>Accent Color <input type="color" id="color-accent" value="#00ffcc"></label>
+                </div>
+
+                <!-- Guide Tab -->
+                <div class="panel" id="tab-guide">
+                    <div class="guide-item">
+                        <h4>Lerp (Smoothness)</h4>
+                        <p>Lenis kütüphanesi için kaydırma pürüzsüzlüğü. Düşük değerler daha yavaş/yumuşak duruş sağlar.</p>
+                        <code>lerp: 0.1</code>
+                    </div>
+                    <div class="guide-item">
+                        <h4>Skew (Eğilme)</h4>
+                        <p>Kaydırma hızına göre kartların yamulma açısını belirler.</p>
+                        <code>skewX(deg)</code>
+                    </div>
+                    <div class="guide-item">
+                        <h4>Z-Axis (Zoom)</h4>
+                        <p>Görselin ne kadar büyüyeceğini belirler. `scale` değerini etkiler.</p>
+                        <code>gsap.to(img, {scale: 20})</code>
+                    </div>
+                    <div class="guide-item">
+                        <h4>Stagger (Gecikme)</h4>
+                        <p>Harflerin sırayla gelme hızı. Yüksek değer daha yavaş giriş demektir.</p>
+                        <code>stagger: 0.05</code>
+                    </div>
+                </div>
+            </div>
+            <button id="apply-all">Tümünü Uygula</button>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+    <script src="main.js" type="module"></script>
+</body>
+</html>
